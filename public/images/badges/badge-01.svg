@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <path d="M300 40 L525 170 L525 430 L300 560 L75 430 L75 170 Z" fill="#ff6b2c"/>
+  <path d="M300 80 L490 190 L490 410 L300 520 L110 410 L110 190 Z" fill="#ffffff" opacity="0.92"/>
+  <circle cx="300" cy="260" r="80" fill="#ff6b2c"/>
+  <path d="M262 260 L290 288 L340 236" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="300" y="410" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="34" fill="#1b1d22">SKILL BADGE</text>
+</svg>
