@@ -202,9 +202,9 @@
     "sourceCode": "सोर्स कोड"
   },
   "Skills": {
-    "frontend": "फ्रंटएंड (Frontend)",
-    "backend": "बैकएंड (Backend)",
-    "tools": "उपकरण (Tools) और डेवऑप्स (DevOps)",
+    "frontend": "फ्रंटएंड",
+    "backend": "बैकएंड",
+    "tools": "टूल्स और DevOps",
     "itemsLabel": "आइटम",
     "subtitle": "मेरे प्रोजेक्ट्स के पीछे मौजूद फ़्रेमवर्क, भाषाएँ और टूल्स देखने के लिए किसी भी फ़ोल्डर पर क्लिक करें।",
     "frontendDesc": "रेस्पॉन्सिव वेब इंटरफ़ेस, React Native मोबाइल ऐप्स, SSR/SSG पेज और स्टाइलिंग।",
