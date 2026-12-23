@@ -38,9 +38,12 @@ export function ButtonLink({
     </>
   );
   const isExternal = external ?? /^(https?:|mailto:)/.test(href);
+  /* Files in /public (e.g. the resume PDF) are not pages: next/link would route to them
+     client-side and show the 404 page until a reload, so use a plain link in a new tab. */
+  const isFile = /\.\w+(?:[?#].*)?$/.test(href);
   return (
     <span className="inline-block">
-      {isExternal ? (
+      {isExternal || isFile ? (
         <a className={cls} href={href} aria-label={ariaLabel} target="_blank" rel="noopener noreferrer">
           {inner}
         </a>
